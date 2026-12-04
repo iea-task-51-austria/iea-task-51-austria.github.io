@@ -1,0 +1,148 @@
+---
+title: "3. IEA Task 51 Österreich-Workshop"
+author: "Irene Schicker, Lukas Strauss"
+date: "2026-11-18"
+date-modified: last-modified
+categories:
+  - general
+execute:
+  echo: false
+  warning: false
+  message: false
+format:
+  html:
+    link-external-icon: true
+    link-external-newwindow: true
+    css: ../css/styles.css
+title-block-banner: "#00000000"
+title-block-banner-color: "#ffffff"
+include-in-header:
+  - text: |
+      <style>
+      #title-block-header.quarto-title-block.default .quarto-title-meta { color: #ffffff; }
+      .quarto-title-block .quarto-title-banner { height: 0; }
+      #title-block-header {
+        background-image: url(images/01_plenum.jpg);
+        background-size: cover;
+        background-position-y: center;
+        height: 250px;
+      }
+      </style>
+
+  - text: |
+      <style>
+      /* responsive gallery grid */
+      #impressions, #slido-grid, #flipcharts {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 12px;
+        margin-top: .5rem;
+      }
+      #impressions figure, #slido-grid figure, #flipcharts figure { margin: 0; }
+      /* uniform photo thumbnails: 16:9 crop, rounded corners, subtle shadow */
+      #impressions img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 2px 12px rgba(0,0,0,.08);
+      }
+      /* slido + flipcharts: show full slide/sheet, no crop */
+      #slido-grid img, #flipcharts img {
+        width: 100%;
+        object-fit: contain;
+        border-radius: 10px;
+        box-shadow: 0 2px 12px rgba(0,0,0,.08);
+        background: #fff;
+      }
+      #impressions figcaption, #slido-grid figcaption, #flipcharts figcaption {
+        font-size: .9rem;
+        color: #6b7280;
+        margin-top: .35rem;
+      }
+      </style>
+editor: visual
+---
+
+# "IEA Task 51 / Forecasting for the weather-driven energy system" – 3. Österreich-Workshop
+
+Wie gelangen wir von **Wetterprognosen zu Entscheidungen** in der Energiebranche? Und wie lassen sich **KI-gestützte Decision-Support-Systeme** so konzipieren, dass sie robust, sicher und im Betrieb vertrauenswürdig sind?
+
+Diese Fragen standen im Mittelpunkt des 3. #IEA Task 51 Österreich-Workshops am **18. November 2026** im Austro Tower in Wien. **Rund 90 Teilnehmende** aus Energieversorgung, Netzbetrieb, Energiehandel, Forschung und Behörden diskutierten entlang der gesamten Kette – von **KI-Wettermodellen** (AIFS, GraphCast) und **Unsicherheits- und Extremereignis-Prognosen** über **operationelle Entscheidungsunterstützung** bis hin zu **Sicherheit, Verifikation und Regulatorik** (EU AI Act) für KI in sicherheitskritischen Anwendungen.
+
+Veranstaltet wurde der Workshop von **GeoSphere Austria**, **Austro Control Digital Services** und **WEB Windenergie AG**.
+
+**Key Notes:**
+
+- **Bernhard Niedermoser** (GeoSphere Austria): *Von der Vorhersage zum Impakt – was wir aus Extremereignissen & Katastrophenmanagement für die Energiebranche mitnehmen können*
+- **Birgit Reinhofer-Mitterer & Mario Wellscheller** (Austro Control): *(AI) Innovation in Air Traffic Management*
+- **Benoît Bletterie** (Austrian Power Grid): *KI im Netzbetrieb – Erwartungen und Hürden im Praxis-Check*
+
+## Programm & Sessions
+
+Der Tag gliederte sich in eine **Einordnung** (inkl. slido-Umfrage zu KI-Reifegrad und KI-Wettermodellen), drei **Key Notes** sowie zwei Blöcke an Kurzvorträgen:
+
+- **Kurzvorträge I – Forschung und Prognosetools in Entwicklung:** ML-basierte Vereisungsprognosen für Windturbinen (EASE, AIT), Destination Earth On-Demand Extremes (GeoSphere Austria), extreme Erzeugungsabweichungen im Stromnetz (AEONEX, Austro Control Digital Services) und Asset-Level Risk Assessment aus Klimadaten (Open Beta).
+- **Kurzvorträge II – KI-Einsatz in sicherheitskritischen Anwendungsbereichen:** Produktion als aktiver Teilnehmer im Energiesystem (Siemens), *Less Copper, More Code* im Netzbetrieb (GeoSphere Austria), EU AI Act & EASA AI Guidelines in Action (SIMONA, Austro Control Digital Services) sowie KI und IT-Security aus Sicht der Lehre (FH Technikum Wien).
+
+Das vollständige Programm, **alle Präsentationen als Einzel-PDFs** sowie das Resümee finden sich auf der Rückblick-Seite:
+
+::: {.blue-underline .center-text}
+[**Zum Rückblick & allen Präsentationen 2026**](https://iea-task-51-austria.github.io/workshops/){.external target="_blank"}
+:::
+
+## Stimmungsbild aus dem Publikum – slido-Umfrage
+
+Begleitend liefen über den Tag mehrere slido-Umfragen. Einige Ergebnisse im Überblick:
+
+- Beim **Reifegrad KI-gestützter Decision-Support-Systeme** im eigenen Unternehmen (Skala 1–7) lag der Schnitt bei **3,2** – die meisten Häuser stehen also noch am Anfang bis in der Mitte des Weges.
+- **KI-Wettermodelle** (z. B. AIFS, GraphCast) sind in der Breite noch nicht angekommen: **50 %** nutzen sie *nicht*, weitere 20 % wissen nicht, was ihr Prognoseanbieter einsetzt; nur **6 %** betreiben sie operativ.
+- Bei der **Schätzfrage** (rohes KI-Ensemble AIFS ENS vs. physikalisches IFS ENS beim 10-m-Wind) landete die Mehrheit bei "etwa gleichwertig" (Schnitt **3,1**).
+- Am dringendsten fehlt für einen echten Mehrwert aus KI-Wettermodellen: **feinere zeitliche Auflösung (45 %)**, **verlässliche Extremereignis-Prognosen (36 %)** und **Verifikation an den eigenen Standorten (23 %)**.
+
+In den offenen Fragen dominierten am Ende **Vernetzung**, **Vielfalt** und *"Menschen als Decision Maker"* als wichtigste Erkenntnisse – und der Wunsch, dass IEA Task 51 vor allem die **Vernetzung der Branchen**, **konkrete Verwendungsbeispiele** und den **Business Case** weiter unterstützt.
+
+::: {#slido-grid lightbox="auto"}
+![](images/slido/slido_1a.png){fig-alt="slido 1a – Word Cloud teilnehmende Unternehmen und Einrichtungen" fig-cap="1a · Teilnehmende Unternehmen & Forschungseinrichtungen"}
+![](images/slido/slido_1b.png){fig-alt="slido 1b – Word Cloud Erwartungen" fig-cap="1b · Worauf liegt heute Ihr Augenmerk?"}
+![](images/slido/slido_1c.png){fig-alt="slido 1c – Reifegrad KI-Decision-Support" fig-cap="1c · Reifegrad KI-Decision-Support (Ø 3,2)"}
+![](images/slido/slido_2a.png){fig-alt="slido 2a – Nutzung KI-Wettermodelle" fig-cap="2a · Nutzen Sie KI-Wettermodelle als Prognose-Eingang?"}
+![](images/slido/slido_2b.png){fig-alt="slido 2b – Schätzfrage AIFS ENS vs IFS ENS" fig-cap="2b · Schätzfrage: AIFS ENS vs. IFS ENS (10-m-Wind)"}
+![](images/slido/slido_2c.png){fig-alt="slido 2c – Was fehlt für Mehrwert" fig-cap="2c · Was fehlt am dringendsten für einen Mehrwert?"}
+![](images/slido/slido_9a.png){fig-alt="slido 9a – wichtigste Erkenntnis" fig-cap="9a · Ihre wichtigste Erkenntnis heute"}
+![](images/slido/slido_9b.png){fig-alt="slido 9b – Aspekte weiterverfolgen" fig-cap="9b · Welche Aspekte wollen Sie weiterverfolgen?"}
+![](images/slido/slido_9c.png){fig-alt="slido 9c – Wie kann IEA Task 51 unterstützen" fig-cap="9c · Wie kann IEA Task 51 künftig unterstützen?"}
+:::
+
+## Aus den Breakout-Gruppen
+
+In moderierten Kleingruppen wurde entlang konkreter Fragestellungen weitergearbeitet. Die Flipcharts geben einen Eindruck der Diskussion:
+
+- **Gruppe A – Nebel & lokale Phänomene:** Nebel in Tälern und Becken, Dauernebel-Lagen und deren Auflösung, die Bedeutung für die Energiewirtschaft (PV-Erzeugung, Last) sowie Kälte- und Ausbreitungseffekte.
+- **Gruppe C – Prognosegüte & Unsicherheiten:** *Was ist eine gute Prognose?* – Güte über die Prognoselaufzeit und abhängig von der Wetterlage, Modellentwicklung, SWOT & Kommunikation, Daten­verfügbarkeit und Aggregierung bis hin zu Unsicherheiten im Strompreis.
+- **Recommended Practices – Ensembles:** Wie vermittelt und verwendet man Ensembles richtig? Ensemble-Kombinationen und Postprocessing, benötigte Ressourcen, Multi-Model-Ensembles und punktweise Meta-Prognosen.
+
+::: {#flipcharts lightbox="auto"}
+![](images/flipcharts/gruppe_A.jpg){fig-alt="Flipchart Gruppe A – Nebel in Tälern und Becken" fig-cap="Gruppe A · Nebel & lokale Phänomene"}
+![](images/flipcharts/gruppe_C.jpg){fig-alt="Flipchart Gruppe C – Prognosegüte und Unsicherheiten" fig-cap="Gruppe C · Prognosegüte & Unsicherheiten"}
+![](images/flipcharts/recommended_practices.jpg){fig-alt="Flipchart Recommended Practices – Ensembles" fig-cap="Recommended Practices · Umgang mit Ensembles"}
+:::
+
+## Impressionen
+
+::: {#impressions lightbox="auto"}
+<!-- TODO: Fotocredit ergänzen (z. B. "Foto: © …") -->
+![](images/01_plenum.jpg){fig-alt="Blick ins Plenum" fig-cap="Plenum & Publikum"}
+![](images/02_keynote.jpg){fig-alt="Key Note am Podium" fig-cap="Key Note am Podium"}
+![](images/03_presenting.jpg){fig-alt="Vortragender" fig-cap="Kurzvortrag"}
+![](images/04_slido_stage.jpg){fig-alt="Einordnung mit slido-Umfrage" fig-cap="Einordnung & slido-Umfrage"}
+![](images/05_discussion.jpg){fig-alt="Diskussion" fig-cap="Diskussion & Austausch"}
+![](images/06_networking.jpg){fig-alt="Networking" fig-cap="Networking in den Pausen"}
+![](images/07_group.jpg){fig-alt="Gruppenfoto Vortragende und Organisationsteam" fig-cap="Vortragende & Organisationsteam"}
+:::
+
+## Danke & Ausblick
+
+Ein großes **Danke** an alle Vortragenden, Diskutant:innen und Teilnehmenden – und an das Organisations-Team von **GeoSphere Austria**, **Austro Control Digital Services** und **WEB Windenergie AG**.
+
+Die Botschaft aus dem Workshop ist klar: Der Weg von der Wetterprognose zur robusten, KI-gestützten Entscheidung führt über **Vernetzung der Branchen**, **konkrete Anwendungsfälle** und einen offenen Umgang mit **Unsicherheit und Verifikation**. Wir freuen uns darauf, diese Themen 2027 weiterzuführen – hin zu einem resilienten, wettergetriebenen Energiesystem.
