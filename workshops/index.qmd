@@ -108,13 +108,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 - **Bernhard Niedermoser** (GeoSphere Austria)  
   *Von der Vorhersage zum Impakt –Was können wir aus Extremereignissen & Katastrophenmanagement mitnehmen und für die Energiebranche nutzen*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/NIEDERMOSER_IEAT51AT_Workshop_KeyNote_GeoSphere_2026.pdf"  download="NIEDERMOSER_IEAT51AT_Workshop_KeyNote_GeoSphere_2026.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
@@ -122,13 +120,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 - **Birgit Reinhofer-Mitterer, Mario Wellscheller** (Austro Control)
   *(AI) Innovation in Air Traffic Management*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/REINHOFER_MITTERER_WELLSCHEL_20261118_IEAT51_AT_Workshop.pdf"  download="REINHOFER_MITTERER_WELLSCHEL_20261118_IEAT51_AT_Workshop.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
@@ -161,13 +157,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 - **Irene Schicker** (GeoSphere Austria)
   *Destination Earth On-Demand Extremes –What-if-Szenarien für Wetter & Energieanwendungen*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/SCHICKER_DestinationEarthOn-DemandExtremes.pdf"  download="SCHICKER_DestinationEarthOn-DemandExtremes.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
@@ -176,13 +170,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
   *AEONEX – Extreme Erzeugungsabweichungen von erneuerbaren Energien
 (Wind, Photovoltaik, Kleinwasserkraft) im österreichischen Stromnetz*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/BORS_AEONEX_Kurzvortrag.pdf"  download="BORS_AEONEX_Kurzvortrag.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
@@ -218,13 +210,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 - **Anton Fuxjäger** (GeoSphere Austria)
   *Less Copper, More Code. Von der Prognose zur Entscheidung im Netzbetrieb*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/FUXJAEGER_2026.11.18-EIA51.Enlite.AI.Fuxjaeger.pdf"  download="FUXJAEGER_2026.11.18-EIA51.Enlite.AI.Fuxjaeger.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
@@ -232,13 +222,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
  - **Johannes Sachsperger** (Austro Control Digital Services)
   *SIMONA – EU AI Act und EASA AI Guidelines in Action*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/SACHSPERGER_AI_Act_SIMONA.pdf"  download="SACHSPERGER_AI_Act_SIMONA.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
@@ -246,18 +234,20 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 - **Dimcho Georgiev** (FH Technikum Wien)
   *KI und IT-Security aus Sicht der Lehre an der FH Technikum Wien*
 :::
-<!--
 ::: {.g-col-3}
 <a href="praesentationen/GEORGIEV_BALLNER_Vortrag_KI_IT-Security_in_der_Lehre.pdf"  download="GEORGIEV_BALLNER_Vortrag_KI_IT-Security_in_der_Lehre.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
+
+
+### Resümee & Verabschiedung / slido-Umfrageergebnisse
+
 
 :::: {.grid}
 ::: {.g-col-9}
-- **Resümee & Verabschied**
+- **Resümee & Verabschiedung**
   *Inkl. slido-Umfrageergebnisse*
 :::
 ::: {.g-col-3}
