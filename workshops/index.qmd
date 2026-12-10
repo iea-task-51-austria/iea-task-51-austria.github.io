@@ -38,7 +38,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 
 - Benoît Bletterie (Austrian Power Grid): *KI im Netzbetrieb – Erwartungen und Hürden im Praxis-Check*
 
-**Danke** an alle Vortragenden und Teilnehmenden – und an die Organisations-Team aus GeoSphere Austria & Austro Control Digital Services.
+**Danke** an alle Vortragenden und Teilnehmenden – und an die Organisations-Teams von GeoSphere Austria, Austro Control Digital Services & WEB Windenergie AG.
+
+::: {.blue-underline .center-text}
+[**Zum ausführlichen Blogbeitrag mit Impressionen, slido-Ergebnissen & Flipcharts**](https://iea-task-51-austria.github.io/blog/004_3rd_workshop/){.external target="_blank"}
+:::
 
 
 ## Workshop-Programm
