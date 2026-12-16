@@ -96,9 +96,9 @@ Das vollständige Programm, **alle Präsentationen als Einzel-PDFs** sowie das R
 Begleitend liefen über den Tag mehrere slido-Umfragen. Einige Ergebnisse im Überblick:
 
 - Beim **Reifegrad KI-gestützter Decision-Support-Systeme** im eigenen Unternehmen (Skala 1–7) lag der Schnitt bei **3,2** – die meisten Häuser stehen also noch am Anfang bis in der Mitte des Weges.
-- **KI-Wettermodelle** (z. B. AIFS, GraphCast) sind in der Breite noch nicht angekommen: **50 %** nutzen sie *nicht*, weitere 20 % wissen nicht, was ihr Prognoseanbieter einsetzt; nur **6 %** betreiben sie operativ.
+- **KI-Wettermodelle** (z. B. AIFS, GraphCast) sind in der Breite noch nicht angekommen: **50&nbsp;%** nutzen sie *nicht*, weitere 20&nbsp;% wissen nicht, was ihr Prognoseanbieter einsetzt; nur **6&nbsp;%** betreiben sie operativ.
 - Bei der **Schätzfrage** (rohes KI-Ensemble AIFS ENS vs. physikalisches IFS ENS beim 10-m-Wind) landete die Mehrheit bei "etwa gleichwertig" (Schnitt **3,1**).
-- Am dringendsten fehlt für einen echten Mehrwert aus KI-Wettermodellen: **feinere zeitliche Auflösung (45 %)**, **verlässliche Extremereignis-Prognosen (36 %)** und **Verifikation an den eigenen Standorten (23 %)**.
+- Am dringendsten fehlt für einen echten Mehrwert aus KI-Wettermodellen: **feinere zeitliche Auflösung (45&nbsp;%)**, **verlässliche Extremereignis-Prognosen (36&nbsp;%)** und **Verifikation an den eigenen Standorten (23&nbsp;%)**.
 
 In den offenen Fragen dominierten am Ende **Vernetzung**, **Vielfalt** und *"Menschen als Decision Maker"* als wichtigste Erkenntnisse – und der Wunsch, dass IEA Task 51 vor allem die **Vernetzung der Branchen**, **konkrete Verwendungsbeispiele** und den **Business Case** weiter unterstützt.
 
@@ -138,7 +138,18 @@ In moderierten Kleingruppen wurde entlang konkreter Fragestellungen weitergearbe
 ![](images/04_slido_stage.jpg){fig-alt="Einordnung mit slido-Umfrage" fig-cap="Einordnung & slido-Umfrage"}
 ![](images/05_discussion.jpg){fig-alt="Diskussion" fig-cap="Diskussion & Austausch"}
 ![](images/06_networking.jpg){fig-alt="Networking" fig-cap="Networking in den Pausen"}
+![](images/08_participants.jpg){fig-alt="Teilnehmerinnen und Teilnehmer" fig-cap="Teilnehmer:innen"}
+![](images/09_auditorium.jpg){fig-alt="Publikum im Auditorium" fig-cap="Im Auditorium"}
+![](images/10_networking2.jpg){fig-alt="Austausch in der Pause" fig-cap="Austausch am Rande"}
 ![](images/07_group.jpg){fig-alt="Gruppenfoto Vortragende und Organisationsteam" fig-cap="Vortragende & Organisationsteam"}
+:::
+
+Alle Fotos des Workshops stehen in voller Auflösung zum Download bereit (ZIP, 27 Bilder):
+
+::: {.download-all-button .text-center .mb-5 .mt-4}
+<a href="https://github.com/iea-task-51-austria/iea-task-51-austria.github.io/releases/download/photos-2026/IEAT51AT_WS2026_Fotos.zip" class="btn btn-large btn-primary">
+  <i class="fas fa-download"></i> Alle Fotos (ZIP)
+</a>
 :::
 
 ## Danke & Ausblick
