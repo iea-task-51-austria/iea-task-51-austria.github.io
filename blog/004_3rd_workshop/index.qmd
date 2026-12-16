@@ -144,6 +144,14 @@ In moderierten Kleingruppen wurde entlang konkreter Fragestellungen weitergearbe
 ![](images/07_group.jpg){fig-alt="Gruppenfoto Vortragende und Organisationsteam" fig-cap="Vortragende & Organisationsteam"}
 :::
 
+Alle Fotos des Workshops stehen in voller Auflösung zum Download bereit (ZIP, 27 Bilder):
+
+::: {.download-all-button .text-center .mb-5 .mt-4}
+<a href="https://github.com/iea-task-51-austria/iea-task-51-austria.github.io/releases/download/photos-2026/IEAT51AT_WS2026_Fotos.zip" class="btn btn-large btn-primary">
+  <i class="fas fa-download"></i> Alle Fotos (ZIP)
+</a>
+:::
+
 ## Danke & Ausblick
 
 Ein großes **Danke** an alle Vortragenden, Diskutant:innen und Teilnehmenden – und an das Organisations-Team von **GeoSphere Austria**, **Austro Control Digital Services** und **WEB Windenergie AG**.
