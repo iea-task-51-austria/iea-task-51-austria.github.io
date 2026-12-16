@@ -196,13 +196,11 @@ Die zentrale Frage: Wie gelangen wir von Wetterprognosen zu Entscheidungen in de
 - **Andreas Stephanides** (Siemens)
   *Durch KI, Daten und Analytics wird die Produktion der Zukunft zum aktiven Teilnehmer im Energiesystem*
 :::
-<!--
 ::: {.g-col-3}
-<a href="praesentationen/IEAT51AT_Workshop_2026_Titelfolie.pdf"  download="IEAT51AT_Workshop_2026_Titelfolie.pdf" class="btn btn-primary" role="button">
+<a href="praesentationen/STEPHANIDES_261117_Produktion_der_Zukunft_Energie.pdf"  download="STEPHANIDES_261117_Produktion_der_Zukunft_Energie.pdf" class="btn btn-primary" role="button">
   Download (PDF)
 </a>
 :::
--->
 ::::
 
 :::: {.grid}
